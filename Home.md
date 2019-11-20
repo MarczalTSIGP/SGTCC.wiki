@@ -1,1 +1,1 @@
-Welcome to the SGTCC wiki!
+Seja bem-vindo à wiki do SGTCC!
